@@ -1,0 +1,2 @@
+HTTP requests: ['start', 'second', 'second']
+Staged books: [(1, 'Atlas'), (2, 'Rivers'), (3, 'Clouds')]
